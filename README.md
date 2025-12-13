@@ -1,4 +1,4 @@
-# BeyondChats LLM Evaluation Pipeline
+9# BeyondChats LLM Evaluation Pipeline
 
 ## Overview
 This is an **LLM evaluation pipeline** that automatically scores AI chatbot responses on reliability using three key metrics:
@@ -319,10 +319,3 @@ python main.py --chat sample-chat-conversation-02.json --context sample_context_
 This code is proprietary and for evaluation purposes only.
 
 ---
-
-## Submission Details
-
-- **Assignment**: BeyondChats LLM Engineer Internship
-- **Due**: 14 Dec, 11:59 pm IST
-- **Repository**: [GitHub Link]
-- **Author**: [Your Name]
